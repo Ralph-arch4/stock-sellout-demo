@@ -1,0 +1,241 @@
+store,zone,channel,sku,stock,promo_next_week,days_since_visit,w1,w2,w3,w4,w5,w6,w7,w8
+PV-01,Nord-Ovest,Discount,SKU-101 Snack salato,13,0,10,9,10,11,11,9,11,12,12
+PV-01,Nord-Ovest,Discount,SKU-102 Snack dolce,12,1,10,54,60,52,51,55,43,50,55
+PV-01,Nord-Ovest,Discount,SKU-201 Bevanda 1L,53,1,10,32,25,21,29,28,35,35,28
+PV-01,Nord-Ovest,Discount,SKU-202 Bevanda 0.5L,38,1,10,27,23,26,23,22,29,30,32
+PV-01,Nord-Ovest,Discount,SKU-301 Detergente,4,0,10,48,41,27,48,28,23,20,10
+PV-01,Nord-Ovest,Discount,SKU-401 Cura persona,34,0,10,28,20,19,15,8,12,8,5
+PV-02,Nord-Est,Super,SKU-101 Snack salato,77,0,28,35,29,28,25,26,23,19,4
+PV-02,Nord-Est,Super,SKU-102 Snack dolce,94,0,28,51,47,46,46,54,65,65,67
+PV-02,Nord-Est,Super,SKU-201 Bevanda 1L,92,0,28,38,42,37,39,44,49,49,55
+PV-02,Nord-Est,Super,SKU-202 Bevanda 0.5L,0,0,28,48,30,32,22,30,20,14,7
+PV-02,Nord-Est,Super,SKU-301 Detergente,57,0,28,48,38,51,48,22,20,36,15
+PV-02,Nord-Est,Super,SKU-401 Cura persona,70,0,28,29,30,30,32,26,26,27,27
+PV-03,Centro,Iper,SKU-101 Snack salato,20,0,35,20,22,19,13,16,15,12,14
+PV-03,Centro,Iper,SKU-102 Snack dolce,62,0,35,49,40,52,40,32,22,22,21
+PV-03,Centro,Iper,SKU-201 Bevanda 1L,6,0,35,13,10,17,13,13,7,13,9
+PV-03,Centro,Iper,SKU-202 Bevanda 0.5L,5,0,35,12,10,11,7,7,8,5,2
+PV-03,Centro,Iper,SKU-301 Detergente,16,0,35,9,11,13,12,9,11,13,14
+PV-03,Centro,Iper,SKU-401 Cura persona,18,0,35,26,21,21,20,24,21,16,17
+PV-04,Sud,Iper,SKU-101 Snack salato,81,0,22,37,33,18,36,31,28,27,27
+PV-04,Sud,Iper,SKU-102 Snack dolce,12,0,22,16,17,21,16,13,15,11,13
+PV-04,Sud,Iper,SKU-201 Bevanda 1L,58,0,22,54,64,54,51,52,52,41,57
+PV-04,Sud,Iper,SKU-202 Bevanda 0.5L,1,0,22,10,10,8,8,6,5,8,7
+PV-04,Sud,Iper,SKU-301 Detergente,95,0,22,46,42,43,26,35,16,21,20
+PV-04,Sud,Iper,SKU-401 Cura persona,79,0,22,51,47,57,62,58,63,65,73
+PV-05,Nord-Ovest,Iper,SKU-101 Snack salato,0,0,20,21,22,21,20,23,21,22,28
+PV-05,Nord-Ovest,Iper,SKU-102 Snack dolce,42,0,20,34,30,23,27,19,14,18,18
+PV-05,Nord-Ovest,Iper,SKU-201 Bevanda 1L,0,0,20,8,10,7,9,5,5,3,3
+PV-05,Nord-Ovest,Iper,SKU-202 Bevanda 0.5L,53,0,20,50,40,46,51,58,45,45,46
+PV-05,Nord-Ovest,Iper,SKU-301 Detergente,0,0,20,28,29,19,29,21,17,21,20
+PV-05,Nord-Ovest,Iper,SKU-401 Cura persona,58,0,20,32,35,33,43,35,44,53,46
+PV-06,Nord-Est,Iper,SKU-101 Snack salato,49,0,18,52,45,63,48,32,31,23,36
+PV-06,Nord-Est,Iper,SKU-102 Snack dolce,36,0,18,20,18,18,17,18,20,22,6
+PV-06,Nord-Est,Iper,SKU-201 Bevanda 1L,23,0,18,50,56,52,67,43,58,59,47
+PV-06,Nord-Est,Iper,SKU-202 Bevanda 0.5L,49,0,18,36,40,32,24,25,22,26,22
+PV-06,Nord-Est,Iper,SKU-301 Detergente,1,0,18,23,23,18,21,18,18,19,14
+PV-06,Nord-Est,Iper,SKU-401 Cura persona,24,0,18,49,43,41,29,43,34,34,26
+PV-07,Centro,Iper,SKU-101 Snack salato,31,0,27,31,24,35,25,36,32,38,32
+PV-07,Centro,Iper,SKU-102 Snack dolce,0,0,27,18,18,13,16,8,11,7,3
+PV-07,Centro,Iper,SKU-201 Bevanda 1L,71,0,27,38,32,27,24,22,26,15,13
+PV-07,Centro,Iper,SKU-202 Bevanda 0.5L,57,0,27,26,29,26,26,32,23,32,33
+PV-07,Centro,Iper,SKU-301 Detergente,0,0,27,43,42,45,51,34,42,33,14
+PV-07,Centro,Iper,SKU-401 Cura persona,92,0,27,45,48,53,35,54,50,31,28
+PV-08,Sud,Super,SKU-101 Snack salato,3,0,33,37,33,40,28,41,37,32,36
+PV-08,Sud,Super,SKU-102 Snack dolce,26,0,33,18,20,18,21,20,16,16,17
+PV-08,Sud,Super,SKU-201 Bevanda 1L,71,0,33,30,39,42,42,40,39,39,41
+PV-08,Sud,Super,SKU-202 Bevanda 0.5L,77,0,33,50,55,49,44,47,31,44,41
+PV-08,Sud,Super,SKU-301 Detergente,15,0,33,49,45,41,41,42,33,28,42
+PV-08,Sud,Super,SKU-401 Cura persona,56,0,33,43,35,27,28,27,19,18,3
+PV-09,Nord-Ovest,Iper,SKU-101 Snack salato,127,0,12,51,81,68,68,50,52,62,69
+PV-09,Nord-Ovest,Iper,SKU-102 Snack dolce,28,0,12,35,30,32,31,26,26,30,29
+PV-09,Nord-Ovest,Iper,SKU-201 Bevanda 1L,40,0,12,39,43,32,27,26,18,27,17
+PV-09,Nord-Ovest,Iper,SKU-202 Bevanda 0.5L,49,0,12,49,48,50,40,23,21,29,16
+PV-09,Nord-Ovest,Iper,SKU-301 Detergente,105,0,12,43,42,37,42,40,42,48,36
+PV-09,Nord-Ovest,Iper,SKU-401 Cura persona,26,0,12,25,23,22,25,24,36,21,28
+PV-10,Nord-Est,Iper,SKU-101 Snack salato,60,1,13,24,28,23,30,27,25,24,25
+PV-10,Nord-Est,Iper,SKU-102 Snack dolce,51,1,13,48,43,36,36,37,39,37,39
+PV-10,Nord-Est,Iper,SKU-201 Bevanda 1L,60,0,13,48,52,42,48,66,61,57,49
+PV-10,Nord-Est,Iper,SKU-202 Bevanda 0.5L,0,0,13,35,44,38,45,48,50,42,45
+PV-10,Nord-Est,Iper,SKU-301 Detergente,28,0,13,35,29,37,29,31,22,20,16
+PV-10,Nord-Est,Iper,SKU-401 Cura persona,31,0,13,31,34,29,25,30,35,34,29
+PV-11,Centro,Discount,SKU-101 Snack salato,95,1,12,48,51,45,52,55,55,61,64
+PV-11,Centro,Discount,SKU-102 Snack dolce,126,1,12,52,72,61,63,88,74,86,100
+PV-11,Centro,Discount,SKU-201 Bevanda 1L,1,0,12,12,10,10,10,11,8,7,6
+PV-11,Centro,Discount,SKU-202 Bevanda 0.5L,25,0,12,10,11,8,9,9,7,10,8
+PV-11,Centro,Discount,SKU-301 Detergente,89,0,12,31,39,43,36,39,46,51,47
+PV-11,Centro,Discount,SKU-401 Cura persona,25,0,12,38,44,39,45,42,47,55,54
+PV-12,Sud,Discount,SKU-101 Snack salato,78,0,6,52,38,51,48,55,52,60,64
+PV-12,Sud,Discount,SKU-102 Snack dolce,19,0,6,13,14,14,18,18,19,20,24
+PV-12,Sud,Discount,SKU-201 Bevanda 1L,77,0,6,41,44,50,34,43,38,45,32
+PV-12,Sud,Discount,SKU-202 Bevanda 0.5L,75,0,6,67,51,57,52,59,60,56,64
+PV-12,Sud,Discount,SKU-301 Detergente,32,0,6,31,29,29,19,21,15,20,13
+PV-12,Sud,Discount,SKU-401 Cura persona,4,0,6,9,9,9,8,6,8,7,3
+PV-13,Nord-Ovest,Iper,SKU-101 Snack salato,42,0,34,48,45,40,47,52,37,45,42
+PV-13,Nord-Ovest,Iper,SKU-102 Snack dolce,10,0,34,24,20,25,26,23,24,33,34
+PV-13,Nord-Ovest,Iper,SKU-201 Bevanda 1L,19,0,34,45,50,35,36,31,27,26,18
+PV-13,Nord-Ovest,Iper,SKU-202 Bevanda 0.5L,8,0,34,8,10,7,6,6,5,4,1
+PV-13,Nord-Ovest,Iper,SKU-301 Detergente,62,0,34,37,35,37,27,30,34,36,33
+PV-13,Nord-Ovest,Iper,SKU-401 Cura persona,54,1,34,41,35,32,26,17,13,7,22
+PV-14,Nord-Est,Discount,SKU-101 Snack salato,81,0,10,50,41,53,59,54,60,50,59
+PV-14,Nord-Est,Discount,SKU-102 Snack dolce,28,0,10,16,18,20,20,19,18,21,21
+PV-14,Nord-Est,Discount,SKU-201 Bevanda 1L,44,0,10,38,61,63,65,66,74,73,80
+PV-14,Nord-Est,Discount,SKU-202 Bevanda 0.5L,10,0,10,12,14,19,13,19,16,19,20
+PV-14,Nord-Est,Discount,SKU-301 Detergente,49,0,10,57,52,58,63,61,62,66,53
+PV-14,Nord-Est,Discount,SKU-401 Cura persona,22,0,10,17,14,16,16,16,15,11,11
+PV-15,Centro,Super,SKU-101 Snack salato,132,0,16,54,58,51,47,49,53,57,22
+PV-15,Centro,Super,SKU-102 Snack dolce,121,1,16,56,53,49,41,34,45,22,31
+PV-15,Centro,Super,SKU-201 Bevanda 1L,10,0,16,10,9,8,9,8,7,6,9
+PV-15,Centro,Super,SKU-202 Bevanda 0.5L,9,0,16,33,26,21,19,16,17,11,12
+PV-15,Centro,Super,SKU-301 Detergente,110,0,16,55,42,54,45,50,48,33,33
+PV-15,Centro,Super,SKU-401 Cura persona,88,0,16,47,51,64,50,63,57,63,57
+PV-16,Sud,Discount,SKU-101 Snack salato,42,0,6,29,33,36,32,35,32,32,24
+PV-16,Sud,Discount,SKU-102 Snack dolce,13,0,6,11,8,9,11,9,9,11,10
+PV-16,Sud,Discount,SKU-201 Bevanda 1L,19,0,6,26,24,23,24,29,26,29,8
+PV-16,Sud,Discount,SKU-202 Bevanda 0.5L,75,0,6,41,52,39,37,51,46,48,50
+PV-16,Sud,Discount,SKU-301 Detergente,77,0,6,52,51,46,47,59,60,74,51
+PV-16,Sud,Discount,SKU-401 Cura persona,19,0,6,9,9,9,8,8,8,9,7
+PV-17,Nord-Ovest,Iper,SKU-101 Snack salato,138,0,24,54,56,63,69,50,51,62,61
+PV-17,Nord-Ovest,Iper,SKU-102 Snack dolce,39,0,24,48,61,57,75,53,71,60,86
+PV-17,Nord-Ovest,Iper,SKU-201 Bevanda 1L,13,1,24,43,43,31,31,42,37,26,41
+PV-17,Nord-Ovest,Iper,SKU-202 Bevanda 0.5L,11,0,24,19,16,11,17,14,15,11,3
+PV-17,Nord-Ovest,Iper,SKU-301 Detergente,36,0,24,30,30,26,21,23,21,22,14
+PV-17,Nord-Ovest,Iper,SKU-401 Cura persona,20,1,24,13,12,12,8,5,7,4,3
+PV-18,Nord-Est,Super,SKU-101 Snack salato,0,0,4,48,51,40,50,47,52,45,44
+PV-18,Nord-Est,Super,SKU-102 Snack dolce,66,1,4,39,42,45,45,45,54,53,15
+PV-18,Nord-Est,Super,SKU-201 Bevanda 1L,7,0,4,44,48,39,48,57,63,48,60
+PV-18,Nord-Est,Super,SKU-202 Bevanda 0.5L,26,0,4,39,40,32,22,19,20,14,1
+PV-18,Nord-Est,Super,SKU-301 Detergente,25,0,4,11,12,11,15,14,12,13,19
+PV-18,Nord-Est,Super,SKU-401 Cura persona,25,0,4,52,56,51,41,34,32,20,22
+PV-19,Centro,Super,SKU-101 Snack salato,129,0,5,40,76,59,83,72,72,73,76
+PV-19,Centro,Super,SKU-102 Snack dolce,51,1,5,43,48,49,58,43,63,57,56
+PV-19,Centro,Super,SKU-201 Bevanda 1L,18,0,5,14,18,16,17,16,13,14,17
+PV-19,Centro,Super,SKU-202 Bevanda 0.5L,43,0,5,28,27,29,29,32,35,37,32
+PV-19,Centro,Super,SKU-301 Detergente,85,1,5,51,37,40,31,37,36,40,43
+PV-19,Centro,Super,SKU-401 Cura persona,62,0,5,29,46,51,52,49,46,43,39
+PV-20,Sud,Super,SKU-101 Snack salato,47,0,7,34,35,37,29,27,29,36,35
+PV-20,Sud,Super,SKU-102 Snack dolce,24,0,7,17,15,21,14,15,12,11,10
+PV-20,Sud,Super,SKU-201 Bevanda 1L,35,0,7,17,18,15,15,16,23,23,20
+PV-20,Sud,Super,SKU-202 Bevanda 0.5L,4,1,7,18,24,20,24,24,32,23,29
+PV-20,Sud,Super,SKU-301 Detergente,10,0,7,32,36,39,40,26,43,27,32
+PV-20,Sud,Super,SKU-401 Cura persona,12,0,7,15,15,13,14,10,10,10,8
+PV-21,Nord-Ovest,Super,SKU-101 Snack salato,61,0,35,37,38,41,34,39,34,34,35
+PV-21,Nord-Ovest,Super,SKU-102 Snack dolce,41,0,35,44,39,32,32,21,18,18,9
+PV-21,Nord-Ovest,Super,SKU-201 Bevanda 1L,55,0,35,51,40,48,45,26,36,21,36
+PV-21,Nord-Ovest,Super,SKU-202 Bevanda 0.5L,21,0,35,10,7,7,7,6,4,4,2
+PV-21,Nord-Ovest,Super,SKU-301 Detergente,69,1,35,33,41,42,56,45,58,61,57
+PV-21,Nord-Ovest,Super,SKU-401 Cura persona,78,0,35,31,26,30,29,34,28,17,21
+PV-22,Nord-Est,Discount,SKU-101 Snack salato,10,0,10,19,19,14,11,12,3,9,0
+PV-22,Nord-Est,Discount,SKU-102 Snack dolce,61,0,10,39,60,41,50,38,44,52,38
+PV-22,Nord-Est,Discount,SKU-201 Bevanda 1L,17,0,10,26,33,24,28,27,30,24,28
+PV-22,Nord-Est,Discount,SKU-202 Bevanda 0.5L,95,0,10,56,47,45,60,52,52,53,50
+PV-22,Nord-Est,Discount,SKU-301 Detergente,0,0,10,70,55,66,67,55,57,55,52
+PV-22,Nord-Est,Discount,SKU-401 Cura persona,38,0,10,52,49,68,47,55,56,53,42
+PV-23,Centro,Iper,SKU-101 Snack salato,61,0,8,40,47,62,45,56,61,57,63
+PV-23,Centro,Iper,SKU-102 Snack dolce,30,0,8,30,28,37,37,32,45,34,38
+PV-23,Centro,Iper,SKU-201 Bevanda 1L,15,0,8,15,12,14,13,11,13,10,9
+PV-23,Centro,Iper,SKU-202 Bevanda 0.5L,51,1,8,27,23,24,22,17,16,12,14
+PV-23,Centro,Iper,SKU-301 Detergente,115,0,8,50,56,42,44,36,27,45,28
+PV-23,Centro,Iper,SKU-401 Cura persona,14,0,8,23,22,19,14,13,16,9,12
+PV-24,Sud,Iper,SKU-101 Snack salato,21,0,31,47,45,50,48,40,48,52,55
+PV-24,Sud,Iper,SKU-102 Snack dolce,0,0,31,13,14,16,17,15,17,18,6
+PV-24,Sud,Iper,SKU-201 Bevanda 1L,29,0,31,12,11,13,8,10,7,6,3
+PV-24,Sud,Iper,SKU-202 Bevanda 0.5L,84,0,31,37,30,35,28,38,33,28,24
+PV-24,Sud,Iper,SKU-301 Detergente,11,0,31,16,17,19,18,17,17,16,20
+PV-24,Sud,Iper,SKU-401 Cura persona,118,0,31,63,59,48,52,68,64,78,76
+PV-25,Nord-Ovest,Iper,SKU-101 Snack salato,29,0,28,38,42,36,30,24,31,21,15
+PV-25,Nord-Ovest,Iper,SKU-102 Snack dolce,0,0,28,15,18,20,25,21,23,28,31
+PV-25,Nord-Ovest,Iper,SKU-201 Bevanda 1L,99,0,28,50,45,49,55,47,63,46,60
+PV-25,Nord-Ovest,Iper,SKU-202 Bevanda 0.5L,6,0,28,38,45,37,42,37,39,31,36
+PV-25,Nord-Ovest,Iper,SKU-301 Detergente,0,0,28,48,44,48,39,42,47,53,46
+PV-25,Nord-Ovest,Iper,SKU-401 Cura persona,49,0,28,63,50,45,48,38,43,13,15
+PV-26,Nord-Est,Discount,SKU-101 Snack salato,86,0,34,42,33,35,18,19,22,12,10
+PV-26,Nord-Est,Discount,SKU-102 Snack dolce,63,0,34,35,35,27,27,17,22,19,27
+PV-26,Nord-Est,Discount,SKU-201 Bevanda 1L,90,0,34,59,66,46,64,57,66,73,75
+PV-26,Nord-Est,Discount,SKU-202 Bevanda 0.5L,1,0,34,33,30,30,27,20,19,10,5
+PV-26,Nord-Est,Discount,SKU-301 Detergente,13,0,34,31,29,27,22,20,8,13,0
+PV-26,Nord-Est,Discount,SKU-401 Cura persona,102,0,34,36,45,47,39,27,29,24,19
+PV-27,Centro,Iper,SKU-101 Snack salato,44,1,8,32,31,33,30,24,27,27,20
+PV-27,Centro,Iper,SKU-102 Snack dolce,1,0,8,20,20,24,32,27,27,27,32
+PV-27,Centro,Iper,SKU-201 Bevanda 1L,6,0,8,17,16,20,20,20,25,18,25
+PV-27,Centro,Iper,SKU-202 Bevanda 0.5L,86,0,8,54,42,47,40,40,30,14,9
+PV-27,Centro,Iper,SKU-301 Detergente,14,0,8,30,44,29,37,33,32,28,28
+PV-27,Centro,Iper,SKU-401 Cura persona,61,1,8,44,47,51,43,22,31,25,21
+PV-28,Sud,Iper,SKU-101 Snack salato,18,0,25,39,36,31,33,24,23,26,7
+PV-28,Sud,Iper,SKU-102 Snack dolce,25,0,25,16,16,15,14,11,14,7,13
+PV-28,Sud,Iper,SKU-201 Bevanda 1L,13,0,25,18,15,12,11,12,13,12,7
+PV-28,Sud,Iper,SKU-202 Bevanda 0.5L,18,0,25,21,22,18,23,15,14,19,16
+PV-28,Sud,Iper,SKU-301 Detergente,40,0,25,17,19,15,19,17,22,19,22
+PV-28,Sud,Iper,SKU-401 Cura persona,85,0,25,38,39,35,33,21,25,13,11
+PV-29,Nord-Ovest,Iper,SKU-101 Snack salato,52,0,26,43,54,69,69,65,67,75,79
+PV-29,Nord-Ovest,Iper,SKU-102 Snack dolce,73,0,26,63,57,47,53,44,46,43,50
+PV-29,Nord-Ovest,Iper,SKU-201 Bevanda 1L,2,0,26,8,11,11,10,8,7,7,10
+PV-29,Nord-Ovest,Iper,SKU-202 Bevanda 0.5L,14,0,26,34,42,39,36,25,22,32,34
+PV-29,Nord-Ovest,Iper,SKU-301 Detergente,19,0,26,35,36,29,26,33,25,24,25
+PV-29,Nord-Ovest,Iper,SKU-401 Cura persona,57,0,26,48,56,59,67,73,79,75,75
+PV-30,Nord-Est,Iper,SKU-101 Snack salato,52,0,25,25,28,33,33,37,39,43,45
+PV-30,Nord-Est,Iper,SKU-102 Snack dolce,72,0,25,30,32,30,36,44,31,37,39
+PV-30,Nord-Est,Iper,SKU-201 Bevanda 1L,42,0,25,28,33,32,41,39,40,40,49
+PV-30,Nord-Est,Iper,SKU-202 Bevanda 0.5L,45,0,25,21,24,21,21,17,11,13,13
+PV-30,Nord-Est,Iper,SKU-301 Detergente,129,1,25,60,55,67,76,70,64,77,28
+PV-30,Nord-Est,Iper,SKU-401 Cura persona,2,0,25,15,19,15,16,17,16,20,21
+PV-31,Centro,Super,SKU-101 Snack salato,0,0,13,27,35,37,35,44,38,48,51
+PV-31,Centro,Super,SKU-102 Snack dolce,55,0,13,52,41,37,25,32,18,14,18
+PV-31,Centro,Super,SKU-201 Bevanda 1L,65,0,13,52,51,52,37,40,27,35,17
+PV-31,Centro,Super,SKU-202 Bevanda 0.5L,59,0,13,31,29,41,35,35,40,41,49
+PV-31,Centro,Super,SKU-301 Detergente,18,0,13,66,57,40,38,36,20,36,13
+PV-31,Centro,Super,SKU-401 Cura persona,19,1,13,19,19,20,23,22,22,29,28
+PV-32,Sud,Iper,SKU-101 Snack salato,20,0,3,22,22,20,20,18,15,22,19
+PV-32,Sud,Iper,SKU-102 Snack dolce,6,0,3,13,14,9,12,10,5,6,4
+PV-32,Sud,Iper,SKU-201 Bevanda 1L,17,0,3,23,23,20,18,24,24,23,20
+PV-32,Sud,Iper,SKU-202 Bevanda 0.5L,12,0,3,25,30,26,24,28,27,32,24
+PV-32,Sud,Iper,SKU-301 Detergente,16,0,3,61,35,36,33,20,23,1,9
+PV-32,Sud,Iper,SKU-401 Cura persona,44,0,3,41,42,26,43,45,41,40,36
+PV-33,Nord-Ovest,Discount,SKU-101 Snack salato,56,0,35,56,53,45,50,49,55,43,45
+PV-33,Nord-Ovest,Discount,SKU-102 Snack dolce,91,0,35,57,54,50,42,57,57,52,62
+PV-33,Nord-Ovest,Discount,SKU-201 Bevanda 1L,27,1,35,15,13,10,10,5,6,4,4
+PV-33,Nord-Ovest,Discount,SKU-202 Bevanda 0.5L,4,0,35,8,9,8,11,6,6,6,6
+PV-33,Nord-Ovest,Discount,SKU-301 Detergente,4,0,35,50,51,57,48,51,50,44,62
+PV-33,Nord-Ovest,Discount,SKU-401 Cura persona,107,0,35,48,58,49,65,62,67,61,74
+PV-34,Nord-Est,Super,SKU-101 Snack salato,90,0,7,38,36,46,47,45,53,54,48
+PV-34,Nord-Est,Super,SKU-102 Snack dolce,0,0,7,66,46,48,45,35,38,23,37
+PV-34,Nord-Est,Super,SKU-201 Bevanda 1L,71,0,7,61,62,60,69,85,74,67,68
+PV-34,Nord-Est,Super,SKU-202 Bevanda 0.5L,66,0,7,31,26,25,29,25,31,33,29
+PV-34,Nord-Est,Super,SKU-301 Detergente,34,0,7,33,31,35,38,40,45,38,40
+PV-34,Nord-Est,Super,SKU-401 Cura persona,13,0,7,55,58,51,47,35,24,31,25
+PV-35,Centro,Super,SKU-101 Snack salato,12,1,28,37,44,37,37,26,13,12,9
+PV-35,Centro,Super,SKU-102 Snack dolce,0,0,28,66,72,61,80,73,77,89,32
+PV-35,Centro,Super,SKU-201 Bevanda 1L,34,0,28,43,43,41,40,46,46,53,49
+PV-35,Centro,Super,SKU-202 Bevanda 0.5L,0,0,28,31,31,26,23,19,17,16,18
+PV-35,Centro,Super,SKU-301 Detergente,14,0,28,14,13,15,21,14,14,11,15
+PV-35,Centro,Super,SKU-401 Cura persona,68,1,28,29,30,27,32,24,22,26,21
+PV-36,Sud,Discount,SKU-101 Snack salato,15,0,18,26,20,26,18,17,21,19,29
+PV-36,Sud,Discount,SKU-102 Snack dolce,42,0,18,56,56,54,45,55,61,73,86
+PV-36,Sud,Discount,SKU-201 Bevanda 1L,2,0,18,13,11,9,9,5,4,4,4
+PV-36,Sud,Discount,SKU-202 Bevanda 0.5L,21,0,18,55,45,72,54,60,85,77,85
+PV-36,Sud,Discount,SKU-301 Detergente,106,0,18,52,60,58,53,70,58,59,74
+PV-36,Sud,Discount,SKU-401 Cura persona,27,0,18,24,18,15,26,23,23,19,21
+PV-37,Nord-Ovest,Iper,SKU-101 Snack salato,95,0,24,52,54,33,25,37,18,20,3
+PV-37,Nord-Ovest,Iper,SKU-102 Snack dolce,125,0,24,65,52,45,23,42,25,18,25
+PV-37,Nord-Ovest,Iper,SKU-201 Bevanda 1L,120,0,24,41,51,45,40,36,36,22,37
+PV-37,Nord-Ovest,Iper,SKU-202 Bevanda 0.5L,51,0,24,26,27,38,32,34,37,32,33
+PV-37,Nord-Ovest,Iper,SKU-301 Detergente,84,0,24,51,49,59,57,47,51,54,54
+PV-37,Nord-Ovest,Iper,SKU-401 Cura persona,6,0,24,15,14,14,11,7,8,2,3
+PV-38,Nord-Est,Super,SKU-101 Snack salato,68,0,14,33,33,31,19,24,22,17,12
+PV-38,Nord-Est,Super,SKU-102 Snack dolce,14,0,14,12,10,10,13,11,15,15,16
+PV-38,Nord-Est,Super,SKU-201 Bevanda 1L,101,0,14,63,59,67,58,64,59,62,20
+PV-38,Nord-Est,Super,SKU-202 Bevanda 0.5L,131,0,14,63,56,76,55,71,68,61,71
+PV-38,Nord-Est,Super,SKU-301 Detergente,102,0,14,48,45,52,54,36,42,52,52
+PV-38,Nord-Est,Super,SKU-401 Cura persona,59,1,14,31,28,27,28,21,27,20,16
+PV-39,Centro,Super,SKU-101 Snack salato,64,0,20,32,25,23,25,16,11,11,4
+PV-39,Centro,Super,SKU-102 Snack dolce,0,0,20,38,37,38,33,31,37,36,38
+PV-39,Centro,Super,SKU-201 Bevanda 1L,23,0,20,38,23,30,25,25,12,15,17
+PV-39,Centro,Super,SKU-202 Bevanda 0.5L,26,0,20,46,35,38,42,23,38,26,32
+PV-39,Centro,Super,SKU-301 Detergente,0,0,20,12,13,8,9,11,8,8,7
+PV-39,Centro,Super,SKU-401 Cura persona,128,0,20,53,59,66,73,65,75,77,65
+PV-40,Sud,Super,SKU-101 Snack salato,16,1,19,19,16,19,21,16,19,20,16
+PV-40,Sud,Super,SKU-102 Snack dolce,0,0,19,12,13,11,12,12,9,9,10
+PV-40,Sud,Super,SKU-201 Bevanda 1L,84,0,19,53,51,59,51,67,62,57,20
+PV-40,Sud,Super,SKU-202 Bevanda 0.5L,64,0,19,50,47,43,62,59,68,71,76
+PV-40,Sud,Super,SKU-301 Detergente,35,0,19,54,53,58,58,72,73,73,70
+PV-40,Sud,Super,SKU-401 Cura persona,0,0,19,17,13,15,14,16,12,15,12
