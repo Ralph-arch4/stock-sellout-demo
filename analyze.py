@@ -16,7 +16,7 @@ random.seed(42)
 OUT = os.path.join(os.path.dirname(__file__), "output")
 DATA = os.path.join(os.path.dirname(__file__), "data", "stock_sellout.csv")
 WEEKS = 8
-ZONES = {"Nord-Ovest": "Rep Giulia", "Nord-Est": "Rep Marco", "Centro": "Rep Sara", "Sud": "Rep Luca"}
+ZONES = {"Nord-Ovest": "Rep Alfa", "Nord-Est": "Rep Bravo", "Centro": "Rep Charlie", "Sud": "Rep Delta"}
 CHANNELS = ["Iper", "Super", "Discount"]
 SKUS = ["SKU-101 Snack salato", "SKU-102 Snack dolce", "SKU-201 Bevanda 1L",
         "SKU-202 Bevanda 0.5L", "SKU-301 Detergente", "SKU-401 Cura persona"]
